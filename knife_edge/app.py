@@ -1,5 +1,5 @@
 """
-knife_edge_app.py -- PyQt6 GUI for manual-stage knife-edge beam profiling.
+app.py -- PySide6 GUI for manual-stage knife-edge beam profiling.
 
 Run:  python run.py   (or: python -m knife_edge)
 
@@ -23,9 +23,9 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from PyQt6.QtCore import Qt, QStandardPaths
-from PyQt6.QtGui import QAction, QColor, QKeySequence
-from PyQt6.QtWidgets import (
+from PySide6.QtCore import Qt, QStandardPaths
+from PySide6.QtGui import QAction, QColor, QKeySequence
+from PySide6.QtWidgets import (
     QAbstractItemView, QApplication, QComboBox, QDoubleSpinBox, QFileDialog,
     QFormLayout, QGroupBox, QHBoxLayout, QHeaderView, QLabel, QLineEdit,
     QMainWindow, QMessageBox, QPushButton, QSplitter, QTableWidget,

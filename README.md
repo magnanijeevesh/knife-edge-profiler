@@ -1,6 +1,6 @@
 # Knife-Edge Beam Profiler
 
-PyQt6 desktop app for knife-edge measurement of Gaussian beam radius with a
+PySide6 desktop app for knife-edge measurement of Gaussian beam radius with a
 **manual micrometer stage**: enter each position and power reading, and the erf
 fit, residuals and suggested next position update live.
 
@@ -26,7 +26,7 @@ In VS Code, select the `.venv` interpreter (Ctrl+Shift+P → *Python: Select Int
 ```
 knife_edge/
   core.py      fit, CSV I/O, suggestions, figures (no Qt; testable)
-  app.py       PyQt6 GUI (thin layer over core)
+  app.py       PySide6 GUI (thin layer over core)
 tests/
   test_core.py regression tests against a reference scan
   data/        reference CSVs (Position [µm], Power [mW])
@@ -50,3 +50,7 @@ pyinstaller --noconsole --onedir --name KnifeEdge run.py
 ```
 
 Output is in `dist/KnifeEdge/`; copy the folder to the lab PC (no Python needed there).
+
+## License note
+
+The GUI uses PySide6 (Qt for Python, LGPL), so the packaged .exe can be shared freely.
