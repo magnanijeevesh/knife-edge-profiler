@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Build (PyInstaller)
+build/
+dist/
+*.spec
+
+# Analysis outputs (keep raw data, not regenerated results)
+*_knifeEdge.pdf
+*_GaussProfile.pdf
+*_results.mat
+*_results.json
+
+# Editors / OS
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

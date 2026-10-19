@@ -1,0 +1,4 @@
+PyQt6>=6.5
+matplotlib>=3.8
+numpy>=1.26
+scipy>=1.11
